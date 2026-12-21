@@ -1,0 +1,5 @@
+Coloca aquí el archivo instalador de Windows con el nombre:
+XDualPad-Setup-Windows.exe
+
+Cuando la app de Android esté lista, también podrás colocar aquí el archivo .apk
+y actualizar DOWNLOAD_CONFIG en app.js.
